@@ -19,4 +19,7 @@ public class BlogRequest {
     public void setContent(String content) {
         this.content = content;
     }
+       public void setContent1(String content) {
+        this.content = content;
+    }
 }
